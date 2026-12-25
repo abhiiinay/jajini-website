@@ -1,4 +1,4 @@
-# Jajini Website (`jajini.com`)
+# Jajini Website 
 
 WordPress website and custom theme for **Ms Jajini Susan Varghese**, Consultant Oncoplastic Breast Surgeon in London.
 

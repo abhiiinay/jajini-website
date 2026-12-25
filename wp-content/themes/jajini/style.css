@@ -1,0 +1,3125 @@
+/*
+Theme Name: Jajini
+Theme URI: 
+Author: Your Name
+Description: Custom theme for Jajini Susan Varghese
+Version: 3.5
+*/
+
+/* Font Display Swap for Icon Fonts (Fixes Font Display Warnings) */
+@font-face {
+    font-family: 'Font Awesome 6 Free';
+    font-style: normal;
+    font-weight: 900;
+    font-display: swap;
+    src: url('plugins/fontawesome/webfonts/fa-solid-900.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Font Awesome 6 Free';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('plugins/fontawesome/webfonts/fa-regular-400.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'Font Awesome 6 Brands';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('plugins/fontawesome/webfonts/fa-brands-400.woff2') format('woff2');
+}
+
+.treatment-page-content .icon-block .icon-wrapper .icon-item {
+    text-align: left;
+}
+
+.treatment-page-content .icon-block .icon-wrapper .icon-item .icon {
+    margin: 0 0;
+    margin-bottom: 30px;
+}
+
+.treatment-page-content .icon-block .icon-wrapper .icon-item .text p {
+    text-align-last: left;
+}
+
+/* Sticky Floating Social Sidebar */
+.sticky-social-bar {
+    position: fixed;
+    left: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 9999;
+}
+
+.sticky-social-bar .social-icon {
+    width: 44px;
+    height: 44px;
+    background-color: rgba(12, 12, 12, 0.7);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 16px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.sticky-social-bar .social-icon:hover {
+    transform: translateY(-3px) scale(1.08);
+    color: #ffffff;
+    border-color: rgba(248, 200, 220, 0.8);
+    box-shadow: 0 8px 25px rgba(248, 200, 220, 0.35);
+}
+
+/* Hover background colors for each platform */
+.sticky-social-bar .social-icon.facebook:hover {
+    background-color: #1877f2;
+}
+
+.sticky-social-bar .social-icon.instagram:hover {
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+
+.sticky-social-bar .social-icon.linkedin:hover {
+    background-color: #0077b5;
+}
+
+.sticky-social-bar .social-icon.x-twitter:hover {
+    background-color: #000000;
+}
+
+/* Hide on mobile, tablets, and small laptops (< 1280px) to prevent layout collisions */
+@media (max-width: 1280px) {
+    .sticky-social-bar {
+        display: none !important;
+    }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FOOTER OVERRIDES – 100% match live server reference
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+
+/* FIX 1: Footer top padding – reduce from 100px to 60px */
+.theme-footer {
+    padding-top: 60px !important;
+    font-family: 'Manrope', sans-serif !important;
+}
+
+.theme-footer h1,
+.theme-footer h2,
+.theme-footer h3,
+.theme-footer h4,
+.theme-footer h5,
+.theme-footer h6,
+.theme-footer .footer-details .footer-links h4,
+.theme-footer .footer-details .footer-contact h4,
+.theme-footer .footer-details .footer-contact address h6,
+.theme-footer .footer-details .footer-social-block h4 {
+    font-family: 'Manrope', sans-serif !important;
+}
+
+/* FIX 2: Footer container alignment: moved a little more right on desktop */
+@media (min-width: 992px) {
+    .theme-footer .custom-container,
+    .theme-footer .container.custom-container {
+        margin-left: 95px !important;
+        margin-right: auto !important;
+        max-width: calc(100% - 150px) !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+        box-sizing: border-box !important;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .theme-footer .custom-container,
+    .theme-footer .container.custom-container {
+        margin-left: auto !important;
+        margin-right: auto !important;
+        max-width: 100% !important;
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+        box-sizing: border-box !important;
+    }
+}
+
+/* FIX 3: Logo – size matching reference Image 1 (260px) */
+.theme-footer .footer-about .footer-logo {
+    text-align: left !important;
+    margin-bottom: 20px !important;
+}
+
+.theme-footer .footer-about .footer-logo img {
+    max-width: 260px !important;
+    width: 260px !important;
+    height: auto !important;
+}
+
+/* FIX 4: About text – 17px, white, ALL children white */
+.theme-footer .footer-about .footer-text {
+    text-align: left !important;
+}
+
+.theme-footer .footer-about .footer-text p,
+.theme-footer .footer-about .footer-text p *,
+.theme-footer .footer-about .footer-text p a,
+.theme-footer .footer-about .footer-text p span,
+.theme-footer .footer-about .footer-text p em,
+.theme-footer .footer-about .footer-text p strong {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 300 !important;
+    line-height: 27px !important;
+    text-align: left !important;
+    text-decoration: none !important;
+    max-width: 85% !important;
+}
+
+/* FIX 5: "More about us" – reduce the mt-5 Bootstrap gap */
+.theme-footer .footer-about .button-box {
+    margin-top: 1rem !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+}
+
+.theme-footer .footer-about .button-box.mt-5 {
+    margin-top: 1rem !important;
+}
+
+.theme-footer .footer-about .button-box .link {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 300 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    text-decoration: none !important;
+}
+
+/* All footer links = white, no underline */
+.theme-footer a,
+.theme-footer a:link,
+.theme-footer a:visited {
+    color: #ffffff !important;
+    font-weight: 300 !important;
+    text-decoration: none !important;
+}
+
+.theme-footer a:hover {
+    color: #F8C8DC !important;
+    text-decoration: none !important;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   5-COLUMN FOOTER ROW: Logo | Conditions | Procedures | Quick Links | Address
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.theme-footer .footer-main-flex {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: flex-start !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+/* Col 1: Logo & About (~25% for 3-line paragraph) */
+.theme-footer .footer-col-logo {
+    flex: 0 0 25% !important;
+    max-width: 25% !important;
+    width: 25% !important;
+    box-sizing: border-box !important;
+}
+
+.theme-footer .footer-col-logo .footer-logo {
+    text-align: left !important;
+    margin-bottom: 16px !important;
+}
+
+.theme-footer .footer-col-logo .footer-logo img {
+    max-width: 225px !important;
+    width: 100% !important;
+    height: auto !important;
+    display: block !important;
+}
+
+.theme-footer .footer-col-logo .footer-text p {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 300 !important;
+    line-height: 27px !important;
+    margin-top: 14px !important;
+    margin-bottom: 18px !important;
+    text-align: left !important;
+    max-width: 100% !important;
+}
+
+.theme-footer .footer-col-logo .button-box {
+    margin-top: 0 !important;
+    justify-content: flex-start !important;
+    text-align: left !important;
+}
+
+.theme-footer .footer-col-logo .button-box .link {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 400 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    text-decoration: none !important;
+    transition: color 0.2s ease !important;
+}
+
+.theme-footer .footer-col-logo .button-box .link:hover {
+    color: #F8C8DC !important;
+}
+
+/* Col 2: Conditions (~15%) */
+.theme-footer .footer-col-conditions {
+    flex: 0 0 15% !important;
+    max-width: 15% !important;
+    width: 15% !important;
+    box-sizing: border-box !important;
+}
+
+/* Col 3: Procedures (~20%) */
+.theme-footer .footer-col-procedures {
+    flex: 0 0 20% !important;
+    max-width: 20% !important;
+    width: 20% !important;
+    box-sizing: border-box !important;
+}
+
+/* Col 4: Quick Links (~12%) */
+.theme-footer .footer-col-quicklinks {
+    flex: 0 0 12% !important;
+    max-width: 12% !important;
+    width: 12% !important;
+    box-sizing: border-box !important;
+}
+
+/* Col 5: Address (Central London on top, North London underneath) (~26%) */
+.theme-footer .footer-col-address {
+    flex: 0 0 26% !important;
+    max-width: 26% !important;
+    width: 26% !important;
+    box-sizing: border-box !important;
+}
+
+/* Headings in the 5 columns: 20px */
+.theme-footer .footer-main-flex h4 {
+    text-align: left !important;
+    color: #ffffff !important;
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    line-height: 1.3 !important;
+    margin-bottom: 18px !important;
+    font-family: 'Manrope', sans-serif !important;
+}
+
+/* Navigation lists: 16px */
+.theme-footer .footer-main-flex ul.links-list {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    text-align: left !important;
+}
+
+.theme-footer .footer-main-flex ul.links-list li {
+    margin-bottom: 8px !important;
+    text-align: left !important;
+}
+
+.theme-footer .footer-main-flex ul.links-list li a {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 300 !important;
+    line-height: 28px !important;
+    text-decoration: none !important;
+    transition: color 0.2s ease !important;
+    display: inline-block !important;
+}
+
+.theme-footer .footer-main-flex ul.links-list li a:hover {
+    color: #F8C8DC !important;
+}
+
+/* Address column styling */
+.theme-footer .footer-col-address .address-section {
+    margin-bottom: 22px !important;
+}
+
+.theme-footer .footer-col-address .address-section:last-child {
+    margin-bottom: 0 !important;
+}
+
+.theme-footer .footer-col-address h5.addr-region {
+    color: #ffffff !important;
+    font-size: 20px !important;
+    font-weight: 600 !important;
+    line-height: 1.3 !important;
+    margin-bottom: 10px !important;
+    text-align: left !important;
+    font-family: 'Manrope', sans-serif !important;
+}
+
+.theme-footer .footer-col-address .clinic-block {
+    margin-bottom: 16px !important;
+}
+
+.theme-footer .footer-col-address .clinic-block:last-child {
+    margin-bottom: 0 !important;
+}
+
+.theme-footer .footer-col-address h6.clinic-name {
+    color: rgb(192, 86, 109) !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    margin-bottom: 5px !important;
+    line-height: 1.4 !important;
+    text-align: left !important;
+    font-family: 'Manrope', sans-serif !important;
+}
+
+.theme-footer .footer-col-address p.clinic-street {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 300 !important;
+    line-height: 26px !important;
+    margin: 0 0 6px 0 !important;
+    text-align: left !important;
+}
+
+.theme-footer .footer-col-address ul.clinic-contact {
+    list-style: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    text-align: left !important;
+}
+
+.theme-footer .footer-col-address ul.clinic-contact li {
+    font-size: 16px !important;
+    font-weight: 300 !important;
+    line-height: 26px !important;
+    color: #ffffff !important;
+    margin-bottom: 3px !important;
+    text-align: left !important;
+    font-family: 'Manrope', sans-serif !important;
+}
+
+.theme-footer .footer-col-address ul.clinic-contact li a {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 300 !important;
+    text-decoration: none !important;
+    transition: color 0.2s ease !important;
+    white-space: nowrap !important;
+}
+
+.theme-footer .footer-col-address ul.clinic-contact li a:hover {
+    color: #F8C8DC !important;
+}
+
+/* Social icons block below main flex row: 20px heading */
+.theme-footer .footer-social-block {
+    text-align: left !important;
+    width: 100% !important;
+    margin-top: 35px !important;
+    padding-top: 25px !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.12) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+}
+
+.theme-footer .footer-social-block h4 {
+    text-align: left !important;
+    color: #ffffff !important;
+    font-size: 20px !important;
+    font-weight: 500 !important;
+    margin: 0 !important;
+    font-family: 'Manrope', sans-serif !important;
+}
+
+.theme-footer .footer-social-block .social-wrap {
+    display: flex !important;
+    justify-content: flex-end !important;
+    gap: 12px !important;
+}
+
+.theme-footer .footer-social-block .social-wrap .social-links {
+    width: 44px !important;
+    height: 44px !important;
+    border-radius: 50% !important;
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+}
+
+.theme-footer .footer-social-block .social-wrap .social-links:hover {
+    border-color: #F8C8DC !important;
+    transform: translateY(-2px);
+}
+
+/* Copyright bar = 16px 300 font-weight */
+.theme-footer .footer-bottom .copy-content p,
+.theme-footer .footer-bottom .copy-content p * {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 300 !important;
+    line-height: 27px !important;
+}
+
+.theme-footer .footer-bottom .copy-content {
+    text-align: left;
+}
+
+.theme-footer .footer-bottom .footer-legal-links {
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+@media (min-width: 1200px) {
+    .theme-footer .footer-bottom .copy-content {
+        padding-left: 310px;
+    }
+
+    .theme-footer .footer-bottom .footer-legal-col {
+        padding-right: 220px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .theme-footer .footer-bottom .copy-content {
+        padding-left: 180px;
+    }
+
+    .theme-footer .footer-bottom .footer-legal-col {
+        padding-right: 120px;
+    }
+}
+
+.theme-footer .footer-bottom .footer-legal-links a {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 300 !important;
+    line-height: 27px !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease;
+}
+
+.theme-footer .footer-bottom .footer-legal-links a:hover {
+    color: #b06080 !important;
+    text-decoration: underline !important;
+}
+
+.theme-footer .footer-bottom .footer-legal-links .legal-sep {
+    color: rgba(255, 255, 255, 0.45) !important;
+    font-size: 14px !important;
+    line-height: 1 !important;
+    user-select: none;
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   FOOTER – TABLET & MOBILE RESPONSIVE (≤ 991px)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+
+/* ── Tablet: ≤ 991px ── */
+@media (max-width: 991px) {
+
+    /* Footer top padding */
+    .theme-footer {
+        padding-top: 50px !important;
+    }
+
+    /* Main Flex: stack all 5 columns vertically */
+    .theme-footer .footer-main-flex {
+        flex-direction: column !important;
+        flex-wrap: wrap !important;
+        gap: 0 !important;
+    }
+
+    .theme-footer .footer-col-logo,
+    .theme-footer .footer-col-conditions,
+    .theme-footer .footer-col-procedures,
+    .theme-footer .footer-col-quicklinks,
+    .theme-footer .footer-col-address {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        text-align: center !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12) !important;
+        padding: 24px 0 !important;
+        margin: 0 !important;
+    }
+
+    .theme-footer .footer-col-address {
+        border-bottom: none !important;
+    }
+
+    /* Logo & About: centre on tablet/mobile */
+    .theme-footer .footer-col-logo .footer-logo {
+        text-align: center !important;
+    }
+
+    .theme-footer .footer-col-logo .footer-logo img {
+        margin: 0 auto !important;
+        display: block !important;
+        max-width: 220px !important;
+        width: 220px !important;
+    }
+
+    .theme-footer .footer-col-logo .footer-text,
+    .theme-footer .footer-col-logo .footer-text p,
+    .theme-footer .footer-col-logo .footer-text p * {
+        text-align: center !important;
+        max-width: 100% !important;
+        font-size: 16px !important;
+        line-height: 27px !important;
+    }
+
+    .theme-footer .footer-col-logo .button-box {
+        justify-content: center !important;
+        text-align: center !important;
+    }
+
+    /* Headings: 20px centered */
+    .theme-footer .footer-main-flex h4 {
+        text-align: center !important;
+        font-size: 20px !important;
+        margin-bottom: 14px !important;
+    }
+
+    /* Navigation lists: 16px centered */
+    .theme-footer .footer-main-flex ul.links-list,
+    .theme-footer .footer-main-flex ul.links-list li {
+        text-align: center !important;
+    }
+
+    .theme-footer .footer-main-flex ul.links-list li a {
+        font-size: 16px !important;
+        line-height: 28px !important;
+    }
+
+    /* Address column: 20px heading, 16px body centered */
+    .theme-footer .footer-col-address h5.addr-region {
+        text-align: center !important;
+        font-size: 20px !important;
+        margin-bottom: 10px !important;
+    }
+
+    .theme-footer .footer-col-address h6.clinic-name {
+        text-align: center !important;
+        font-size: 16px !important;
+    }
+
+    .theme-footer .footer-col-address p.clinic-street,
+    .theme-footer .footer-col-address ul.clinic-contact,
+    .theme-footer .footer-col-address ul.clinic-contact li,
+    .theme-footer .footer-col-address ul.clinic-contact li a {
+        text-align: center !important;
+        font-size: 16px !important;
+        line-height: 26px !important;
+    }
+
+    /* Social icons block: centre */
+    .theme-footer .footer-social-block {
+        flex-direction: column !important;
+        gap: 16px !important;
+        text-align: center !important;
+        margin-top: 25px !important;
+        padding-top: 25px !important;
+    }
+
+    .theme-footer .footer-social-block h4 {
+        text-align: center !important;
+        font-size: 20px !important;
+    }
+
+    .theme-footer .footer-social-block .social-wrap {
+        justify-content: center !important;
+    }
+
+    /* Footer bottom bar */
+    .theme-footer .footer-bottom {
+        margin-top: 28px !important;
+    }
+}
+
+/* ── Mobile: ≤ 767px ── */
+@media (max-width: 767px) {
+
+    .theme-footer {
+        padding-top: 40px !important;
+    }
+
+    .theme-footer .footer-col-logo .footer-logo img {
+        max-width: 180px !important;
+        width: 180px !important;
+    }
+
+    .theme-footer .footer-col-logo .footer-text p,
+    .theme-footer .footer-col-logo .footer-text p * {
+        font-size: 15px !important;
+        line-height: 24px !important;
+    }
+
+    .theme-footer .footer-main-flex h4 {
+        font-size: 18px !important;
+        margin-bottom: 12px !important;
+    }
+
+    .theme-footer .footer-main-flex ul.links-list li a {
+        font-size: 15px !important;
+        line-height: 26px !important;
+    }
+
+    .theme-footer .footer-col-address h5.addr-region {
+        font-size: 18px !important;
+    }
+
+    .theme-footer .footer-col-address h6.clinic-name {
+        font-size: 15px !important;
+    }
+
+    .theme-footer .footer-col-address p.clinic-street,
+    .theme-footer .footer-col-address ul.clinic-contact li,
+    .theme-footer .footer-col-address ul.clinic-contact li a {
+        font-size: 15px !important;
+        line-height: 24px !important;
+    }
+
+    .theme-footer .footer-social-block .social-wrap .social-links {
+        width: 40px !important;
+        height: 40px !important;
+    }
+
+    .theme-footer .footer-bottom .copy-content {
+        text-align: center !important;
+    }
+
+    .theme-footer .footer-bottom .copy-content p {
+        font-size: 14px !important;
+        text-align: center !important;
+    }
+
+    .theme-footer .footer-bottom .footer-legal-links {
+        justify-content: center !important;
+        text-align: center !important;
+        gap: 12px !important;
+        margin-top: 10px !important;
+    }
+
+    .theme-footer .footer-bottom .footer-legal-links a {
+        font-size: 14px !important;
+        line-height: 22px !important;
+    }
+
+    .theme-footer .footer-bottom {
+        margin-top: 20px !important;
+        padding: 20px 0 !important;
+    }
+}
+
+/* ── Extra Small Mobile: ≤ 480px ── */
+@media (max-width: 480px) {
+
+    .theme-footer {
+        padding-top: 32px !important;
+    }
+
+    .theme-footer .footer-col-logo .footer-logo img {
+        max-width: 160px !important;
+        width: 160px !important;
+    }
+
+    .theme-footer .footer-social-block .social-wrap {
+        gap: 10px !important;
+    }
+
+    .theme-footer .footer-social-block .social-wrap .social-links {
+        width: 38px !important;
+        height: 38px !important;
+    }
+}
+
+/* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+   VIEW ALL TREATMENTS PILL BUTTON – match reference image
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ */
+.treatment-section {
+    padding-bottom: 70px !important;
+}
+
+.btn-view-all-treatments {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 14px 44px !important;
+    background-color: #ffffff !important;
+    color: #1e293b !important;
+    border: 1px solid #d1d5db !important;
+    border-radius: 50px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    letter-spacing: 1.5px !important;
+    text-transform: uppercase !important;
+    text-decoration: none !important;
+    transition: all 0.3s ease !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+}
+
+.btn-view-all-treatments:hover {
+    background-color: #f8fafc !important;
+    color: #0f172a !important;
+    border-color: #94a3b8 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08) !important;
+}
+
+.btn-view-all-treatments i {
+    font-size: 11px !important;
+    margin-left: 10px !important;
+    color: #0f172a !important;
+}
+
+
+
+
+/* ── Brand Showcase Section ── */
+.brand-showcase-section {
+    padding: 85px 0 !important;
+    background: #fff;
+    border-top: 1px solid #ececec;
+    border-bottom: 1px solid #ececec;
+}
+
+/* Outer flex wrapper: arrows + track */
+.brand-slider-wrapper {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+
+/* Clipping viewport */
+.brand-track-container {
+    flex: 1;
+    overflow: hidden;
+    min-width: 0;
+}
+
+/* Sliding track — JS sets translateX + width */
+.brand-alignment-container {
+    display: flex;
+    align-items: stretch;
+    flex-wrap: nowrap;
+    will-change: transform;
+    /* JS sets transition dynamically */
+}
+
+/* Each slot — JS sets exact pixel width */
+.brand-item {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 24px;
+    box-sizing: border-box;
+}
+
+/* Fixed-height logo box — ensures uniform visual weight */
+.brand-logo-box {
+    width: 100%;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Logo image — consistent sizing regardless of original dimensions */
+.brand-logo-box img {
+    max-width: 100%;
+    max-height: 52px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    filter: none;
+    opacity: 1;
+    /* GPU layer */
+    transform: translateZ(0);
+    backface-visibility: hidden;
+}
+
+/* Arrow buttons */
+.brand-arrow {
+    background: none;
+    border: none;
+    font-size: 38px;
+    line-height: 1;
+    color: #bbb;
+    cursor: pointer;
+    padding: 0 12px;
+    flex-shrink: 0;
+    transition: color 0.2s ease;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.brand-arrow:hover {
+    color: #444;
+}
+
+/* ── Tablet (768px – 1199px): 3 logos ── */
+@media (max-width: 1199px) {
+    .brand-showcase-section {
+        padding: 65px 0 !important;
+        margin-top: 90px !important;
+        margin-bottom: 90px !important;
+    }
+
+    .brand-logo-box {
+        height: 56px;
+    }
+
+    .brand-logo-box img {
+        max-height: 44px;
+    }
+}
+
+/* ── Mobile (< 768px): 1 logo ── */
+@media (max-width: 767px) {
+    .brand-showcase-section {
+        padding: 50px 0 !important;
+        margin-top: 70px !important;
+        margin-bottom: 70px !important;
+    }
+
+    .brand-slider-wrapper {
+        padding: 0 8px;
+    }
+
+    .brand-item {
+        padding: 0 16px;
+    }
+
+    .brand-logo-box {
+        height: 52px;
+    }
+
+    .brand-logo-box img {
+        max-height: 40px;
+    }
+
+    .brand-arrow {
+        font-size: 32px;
+        padding: 0 6px;
+    }
+}
+
+/* ── Insurance Section Label ── */
+.brand-section-label {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #999;
+    margin: 0 0 16px 0;
+    padding-top: 10px;
+}
+
+/* ── Membership Strip ── */
+.membership-strip {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding-top: 0;
+    flex-wrap: wrap;
+}
+
+.membership-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #999;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.membership-divider {
+    width: 1px;
+    height: 40px;
+    background: #e0e0e0;
+    flex-shrink: 0;
+}
+
+.membership-logos {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    flex-wrap: wrap;
+}
+
+.membership-logo-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90px;
+}
+
+.membership-logo-item img {
+    max-height: 80px;
+    max-width: 220px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    opacity: 0.85;
+    transition: opacity 0.25s ease;
+}
+
+.membership-logo-item img:hover {
+    opacity: 1;
+}
+
+@media (max-width: 576px) {
+    .membership-strip {
+        gap: 16px;
+    }
+
+    .membership-divider {
+        display: none;
+    }
+
+    .membership-logos {
+        gap: 20px;
+    }
+
+    .membership-logo-item {
+        height: 70px;
+    }
+
+    .membership-logo-item img {
+        max-height: 60px;
+        max-width: 180px;
+    }
+}
+
+/* ── Fixed Header Architecture (Desktop & Mobile) ── */
+header,
+header.main-header,
+header.inner-header {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    z-index: 10000 !important;
+    -webkit-transform: translateZ(0) !important;
+    transform: translateZ(0) !important;
+    -webkit-backface-visibility: hidden !important;
+    backface-visibility: hidden !important;
+}
+
+header.main-header.nav-hidden,
+header.inner-header.nav-hidden,
+header.nav-hidden {
+    transform: translateZ(0) !important;
+    -webkit-transform: translateZ(0) !important;
+}
+
+header.inner-header {
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.06) !important;
+    transition: box-shadow 0.3s ease, background-color 0.3s ease !important;
+}
+
+header.inner-header.fixed,
+header.inner-header.scrolled,
+header.inner-header.scrolled-past-hero {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.09) !important;
+}
+
+header.inner-header .navbar,
+header.inner-header.fixed .navbar {
+    position: relative !important;
+    top: auto !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+body:not(.home) {
+    padding-top: 85px !important;
+}
+
+@media (max-width: 1199.98px) {
+
+    header,
+    header.main-header,
+    header.inner-header {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+        z-index: 99999 !important;
+        opacity: 1 !important;
+        visibility: visible !important;
+        display: block !important;
+        transform: none !important;
+        -webkit-transform: none !important;
+        transition: background-color 0.35s ease, box-shadow 0.35s ease !important;
+    }
+
+    /* Mobile: Transparent in video section */
+    header.main-header:not(.fixed):not(.scrolled),
+    header.main-header:not(.fixed):not(.scrolled) .navbar {
+        background: transparent !important;
+        background-color: transparent !important;
+        background-image: none !important;
+        box-shadow: none !important;
+    }
+
+    header.main-header:not(.fixed):not(.scrolled) .navbar .burger-menu span,
+    header.main-header:not(.fixed):not(.scrolled) .navbar .navbar-toggler .burger-menu span {
+        background-color: #ffffff !important;
+        background: #ffffff !important;
+    }
+
+    header.main-header:not(.fixed):not(.scrolled) .navbar .cta-btn {
+        color: #ffffff !important;
+        border-color: rgba(255, 255, 255, 0.8) !important;
+        background: transparent !important;
+    }
+
+    header.main-header:not(.fixed):not(.scrolled) .navbar .cta-btn svg path {
+        fill: #ffffff !important;
+        color: #ffffff !important;
+    }
+
+    /* Mobile: Solid white after video section & on inner pages */
+    header.main-header.fixed,
+    header.main-header.scrolled,
+    header.inner-header,
+    header.inner-header.fixed,
+    header.inner-header.scrolled {
+        background-color: #ffffff !important;
+        background: #ffffff !important;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08) !important;
+    }
+
+    header.main-header.fixed .navbar,
+    header.main-header.scrolled .navbar,
+    header.inner-header .navbar {
+        background-color: #ffffff !important;
+        background: #ffffff !important;
+    }
+
+    header.main-header.fixed .navbar .burger-menu span,
+    header.main-header.fixed .navbar .navbar-toggler .burger-menu span,
+    header.main-header.scrolled .navbar .burger-menu span,
+    header.main-header.scrolled .navbar .navbar-toggler .burger-menu span,
+    header.inner-header .navbar .burger-menu span,
+    header.inner-header .navbar .navbar-toggler .burger-menu span {
+        background-color: #b06080 !important;
+        background: #b06080 !important;
+    }
+
+    header.main-header.fixed .navbar .cta-btn,
+    header.main-header.scrolled .navbar .cta-btn,
+    header.inner-header .navbar .cta-btn {
+        color: #000000 !important;
+        border-color: #000000 !important;
+        background: transparent !important;
+    }
+
+    header.main-header.fixed .navbar .cta-btn svg path,
+    header.main-header.scrolled .navbar .cta-btn svg path,
+    header.inner-header .navbar .cta-btn svg path {
+        fill: #000000 !important;
+        color: #000000 !important;
+    }
+
+    body:not(.home) {
+        padding-top: 72px !important;
+    }
+}
+
+@media (max-width: 575.98px) {
+    body:not(.home) {
+        padding-top: 68px !important;
+    }
+}
+
+/* ── Premium CTA Button Styles (Black Text & Glow-Free) ── */
+
+/* 1. Header Desktop & Mobile Top Bar CTA Button */
+header .navbar .other-menu .cta-btn .mobile-call-icon {
+    display: none !important;
+}
+
+header .navbar .other-menu .cta-btn .desktop-icon {
+    display: inline-flex !important;
+}
+
+header .navbar .other-menu .cta-btn .cta-text {
+    display: inline !important;
+}
+
+header .navbar .cta-btn {
+    background-color: transparent !important;
+    color: #000000 !important;
+    border: 1px solid #000000 !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.03em !important;
+    box-shadow: none !important;
+    text-decoration: none !important;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+    border-radius: 50px !important;
+    padding: 12px 30px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+header .navbar .cta-btn i img,
+header .navbar .cta-btn i svg,
+header .navbar .cta-btn i svg path {
+    fill: #000000 !important;
+    color: #000000 !important;
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1) !important;
+}
+
+header .navbar .cta-btn:hover {
+    animation: none !important;
+    background-color: #F8C8DC !important;
+    color: #000000 !important;
+    border-color: #000000 !important;
+    text-decoration: none !important;
+    transform: translateY(-2px) !important;
+    box-shadow: none !important;
+}
+
+header .navbar .cta-btn:hover i img,
+header .navbar .cta-btn:hover i svg,
+header .navbar .cta-btn:hover i svg path {
+    fill: #000000 !important;
+    color: #000000 !important;
+}
+
+/* Mobile View (Header Top Bar): Disable Call Icon / CTA Button */
+@media (max-width: 767.98px) {
+
+    header .navbar .other-menu .cta-btn,
+    header .navbar .other-menu .cta-btn .mobile-call-icon {
+        display: none !important;
+    }
+}
+
+/* Mobile Hamburger Menu Icon: White on Front Page, rgb(176, 96, 128) on Rest */
+header.inner-header .navbar .navbar-toggler .burger-menu span,
+header.inner-header:not(.fixed) .navbar .navbar-toggler .burger-menu span,
+header.inner-header.fixed .navbar .navbar-toggler .burger-menu span,
+header.main-header.fixed .navbar .navbar-toggler .burger-menu span,
+header.main-header.scrolled .navbar .navbar-toggler .burger-menu span,
+.navbar-toggler .burger-menu span,
+.burger-menu span {
+    background-color: rgb(176, 96, 128) !important;
+    background: rgb(176, 96, 128) !important;
+}
+
+header.main-header:not(.fixed):not(.scrolled) .navbar .navbar-toggler .burger-menu span,
+header.main-header:not(.fixed):not(.scrolled) .navbar .burger-menu span {
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+}
+
+/* 2. Responsive Mobile Offcanvas CTA Button */
+.responsive-menu.offcanvas .cta-btn {
+    background-color: #ffffff !important;
+    color: #111827 !important;
+    border: 1.5px solid #111827 !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.04em !important;
+    border-radius: 50px !important;
+    padding: 13px 24px !important;
+    margin: 18px 24px 28px 24px !important;
+    width: calc(100% - 48px) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04) !important;
+    transition: all 0.25s ease !important;
+    justify-content: center !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+}
+
+.responsive-menu.offcanvas .cta-btn i img,
+.responsive-menu.offcanvas .cta-btn i svg,
+.responsive-menu.offcanvas .cta-btn i svg path {
+    fill: #111827 !important;
+    color: #111827 !important;
+    transition: all 0.25s ease !important;
+}
+
+.responsive-menu.offcanvas .cta-btn:hover {
+    animation: none !important;
+    background-color: #111827 !important;
+    color: #ffffff !important;
+    border-color: #111827 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15) !important;
+}
+
+.responsive-menu.offcanvas .cta-btn:hover i img,
+.responsive-menu.offcanvas .cta-btn:hover i svg,
+.responsive-menu.offcanvas .cta-btn:hover i svg path {
+    fill: #ffffff !important;
+    color: #ffffff !important;
+}
+
+/* 3. General Site-Wide CTA Button Hover Polish */
+.cta-btn:hover {
+    animation: none !important;
+    /* Disable shake across the entire website for premium look */
+}
+
+/* 4. Footer CTA Section Button Mobile Alignment & Radius Curve */
+@media (max-width: 575px) {
+    .cta-section .cta-wrap .cta-content .meta-block .cta-btn {
+        font-size: 14px !important;
+        padding: 10px 24px !important;
+        white-space: nowrap !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        width: fit-content !important;
+        margin: 20px auto 0 auto !important;
+        /* Centered standard alignment */
+        border-radius: 50px !important;
+        /* Enforce clean pill radius curve */
+    }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   MEET THE TEAM PAGE — Tailwind Utility Overrides
+   These styles ensure the meet-the-team page renders correctly
+   alongside the existing theme CSS (Bootstrap + theme-style).
+   ══════════════════════════════════════════════════════════════ */
+
+/* ── Layout Utilities ── */
+.w-full {
+    width: 100%;
+}
+
+.h-full {
+    height: 100%;
+}
+
+.w-24 {
+    width: 6rem;
+}
+
+.h-1 {
+    height: 0.25rem;
+}
+
+.w-48 {
+    width: 12rem;
+}
+
+.h-48 {
+    height: 12rem;
+}
+
+.overflow-hidden {
+    overflow: hidden;
+}
+
+.relative {
+    position: relative;
+}
+
+.z-10 {
+    z-index: 10;
+}
+
+.z-20 {
+    z-index: 20;
+}
+
+.block {
+    display: block;
+}
+
+.hidden {
+    display: none;
+}
+
+.inline-flex {
+    display: inline-flex;
+}
+
+/* ── Flexbox ── */
+.flex {
+    display: flex;
+}
+
+.flex-col {
+    flex-direction: column;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.gap-2 {
+    gap: 0.5rem;
+}
+
+.gap-3 {
+    gap: 0.75rem;
+}
+
+.gap-4 {
+    gap: 1rem;
+}
+
+.gap-8 {
+    gap: 2rem;
+}
+
+.gap-12 {
+    gap: 3rem;
+}
+
+/* ── CSS Grid ── */
+.grid {
+    display: grid;
+}
+
+.grid-cols-1 {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+.col-span-12 {
+    grid-column: span 12 / span 12;
+}
+
+/* ── Spacing ── */
+.mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.mt-1 {
+    margin-top: 0.25rem;
+}
+
+.mt-4 {
+    margin-top: 1rem;
+}
+
+.mt-6 {
+    margin-top: 1.5rem;
+}
+
+.mt-16 {
+    margin-top: 4rem;
+}
+
+.mb-1 {
+    margin-bottom: 0.25rem;
+}
+
+.mb-3 {
+    margin-bottom: 0.75rem;
+}
+
+.mb-4 {
+    margin-bottom: 1rem;
+}
+
+.mb-6 {
+    margin-bottom: 1.5rem;
+}
+
+.mb-8 {
+    margin-bottom: 2rem;
+}
+
+.pt-4 {
+    padding-top: 1rem;
+}
+
+.pt-6 {
+    padding-top: 1.5rem;
+}
+
+.pt-36 {
+    padding-top: 9rem;
+}
+
+.pb-16 {
+    padding-bottom: 4rem;
+}
+
+.px-3 {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+}
+
+.px-6 {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.pl-6 {
+    padding-left: 1.5rem;
+}
+
+.py-1 {
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+}
+
+.py-16 {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+.p-6 {
+    padding: 1.5rem;
+}
+
+/* ── Max Width ── */
+.max-w-lg {
+    max-width: 32rem;
+}
+
+.max-w-xl {
+    max-width: 36rem;
+}
+
+.max-w-\[1280px\] {
+    max-width: 1280px;
+}
+
+.max-w-\[280px\] {
+    max-width: 280px;
+}
+
+/* ── Typography ── */
+.text-center {
+    text-align: center;
+}
+
+.text-xs {
+    font-size: 0.75rem;
+    line-height: 1rem;
+}
+
+.text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+}
+
+.text-base {
+    font-size: 1rem;
+    line-height: 1.5rem;
+}
+
+.text-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+}
+
+.text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+}
+
+.text-2xl {
+    font-size: 1.5rem;
+    line-height: 2rem;
+}
+
+.text-3xl {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+}
+
+.text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+}
+
+.text-\[10px\] {
+    font-size: 10px;
+}
+
+.font-bold {
+    font-weight: 700;
+}
+
+.font-extrabold {
+    font-weight: 800;
+}
+
+.uppercase {
+    text-transform: uppercase;
+}
+
+.leading-none {
+    line-height: 1;
+}
+
+.leading-\[1\.05\] {
+    line-height: 1.05;
+}
+
+.leading-relaxed {
+    line-height: 1.625;
+}
+
+.tracking-wider {
+    letter-spacing: 0.05em;
+}
+
+.tracking-widest {
+    letter-spacing: 0.1em;
+}
+
+.tracking-tight {
+    letter-spacing: -0.025em;
+}
+
+.tracking-\[0\.2em\] {
+    letter-spacing: 0.2em;
+}
+
+/* ── Custom Font Families (Manrope) ── */
+.font-label-sm {
+    font-family: 'Manrope', sans-serif;
+}
+
+.font-display-lg {
+    font-family: 'Manrope', sans-serif;
+}
+
+.font-headline-md {
+    font-family: 'Manrope', sans-serif;
+}
+
+.font-body-lg {
+    font-family: 'Manrope', sans-serif;
+}
+
+.font-body-md {
+    font-family: 'Manrope', sans-serif;
+}
+
+/* ── Custom Font Sizes ── */
+.text-label-sm {
+    font-size: 14px;
+    line-height: 18px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+}
+
+.text-body-lg {
+    font-size: 20px;
+    line-height: 32px;
+    font-weight: 400;
+}
+
+.text-body-md {
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 400;
+}
+
+.text-headline-md {
+    font-size: 32px;
+    line-height: 40px;
+    font-weight: 700;
+}
+
+/* ── Colors ── */
+.text-primary {
+    color: #b06080 !important;
+}
+
+.text-secondary {
+    color: #9c8449;
+}
+
+.text-on-background {
+    color: #1a1a1a;
+}
+
+.text-on-background\/80 {
+    color: rgba(26, 26, 26, 0.8);
+}
+
+.text-on-background\/60 {
+    color: rgba(26, 26, 26, 0.6);
+}
+
+.bg-background {
+    background-color: #fdf8f4;
+}
+
+.bg-surface {
+    background-color: #ffffff;
+}
+
+.bg-surface-variant {
+    background-color: #f4ede6;
+}
+
+.bg-white {
+    background-color: #ffffff;
+}
+
+.bg-secondary {
+    background-color: #9c8449;
+}
+
+/* ── Borders ── */
+.border-t {
+    border-top: 1px solid;
+}
+
+.border-l-4 {
+    border-left: 4px solid;
+}
+
+.border-t-8 {
+    border-top-width: 8px;
+    border-top-style: solid;
+}
+
+.border-primary {
+    border-color: #b06080 !important;
+}
+
+.border-secondary {
+    border-color: #9c8449;
+}
+
+.border-surface-variant {
+    border-color: #f4ede6;
+}
+
+.border-outline\/30 {
+    border-color: rgba(209, 199, 188, 0.3);
+}
+
+.border-outline\/20 {
+    border-color: rgba(209, 199, 188, 0.2);
+}
+
+.border-\[8px\] {
+    border-width: 8px;
+    border-style: solid;
+}
+
+.rounded {
+    border-radius: 0.25rem;
+}
+
+.rounded-2xl {
+    border-radius: 24px;
+}
+
+.rounded-full {
+    border-radius: 9999px;
+}
+
+/* ── Shadows ── */
+.shadow-lg {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+.shadow-xl {
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+}
+
+.shadow-2xl {
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+/* ── Images ── */
+.object-cover {
+    object-fit: cover;
+}
+
+.aspect-\[4\/3\] {
+    aspect-ratio: 4 / 3;
+}
+
+.grayscale {
+    filter: grayscale(100%);
+}
+
+.transition-all {
+    transition: all 0.3s ease;
+}
+
+.transition-colors {
+    transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.duration-500 {
+    transition-duration: 500ms;
+}
+
+.duration-700 {
+    transition-duration: 700ms;
+}
+
+/* ── Custom Classes from inline <style> ── */
+.editorial-image-mask {
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+}
+
+.text-overlap {
+    text-shadow: 0 4px 12px rgba(253, 248, 244, 0.8);
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* ── Arbitrary value utilities ── */
+.h-\[300px\] {
+    height: 300px;
+}
+
+.h-\[500px\] {
+    height: 500px;
+}
+
+.text-\[40px\] {
+    font-size: 40px;
+}
+
+.text-\[22px\] {
+    font-size: 22px;
+}
+
+.text-\[24px\] {
+    font-size: 24px;
+}
+
+/* ══════════════════════════════════════════════════════════════
+   RESPONSIVE — md (768px+)
+   ══════════════════════════════════════════════════════════════ */
+@media (min-width: 768px) {
+    .md\:inline {
+        display: inline;
+    }
+
+    .md\:pt-48 {
+        padding-top: 12rem;
+    }
+
+    .md\:pb-24 {
+        padding-bottom: 6rem;
+    }
+
+    .md\:px-12 {
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+
+    .md\:pl-8 {
+        padding-left: 2rem;
+    }
+
+    .md\:p-12 {
+        padding: 3rem;
+    }
+
+    .md\:py-32 {
+        padding-top: 8rem;
+        padding-bottom: 8rem;
+    }
+
+    .md\:mb-6 {
+        margin-bottom: 1.5rem;
+    }
+
+    .md\:mb-10 {
+        margin-bottom: 2.5rem;
+    }
+
+    .md\:mb-12 {
+        margin-bottom: 3rem;
+    }
+
+    .md\:mb-24 {
+        margin-bottom: 6rem;
+    }
+
+    .md\:gap-12 {
+        gap: 3rem;
+    }
+
+    .md\:pt-8 {
+        padding-top: 2rem;
+    }
+
+    .md\:text-5xl {
+        font-size: 3rem;
+        line-height: 1;
+    }
+
+    .md\:text-3xl {
+        font-size: 1.875rem;
+        line-height: 2.25rem;
+    }
+
+    .md\:text-lg {
+        font-size: 1.125rem;
+        line-height: 1.75rem;
+    }
+
+    .md\:text-base {
+        font-size: 1rem;
+        line-height: 1.5rem;
+    }
+
+    .md\:text-\[40px\] {
+        font-size: 40px;
+    }
+
+    .md\:text-\[22px\] {
+        font-size: 22px;
+    }
+
+    .md\:text-\[24px\] {
+        font-size: 24px;
+    }
+
+    .md\:text-label-sm {
+        font-size: 14px;
+        line-height: 18px;
+        font-weight: 600;
+        letter-spacing: 0.1em;
+    }
+
+    .md\:w-64 {
+        width: 16rem;
+    }
+
+    .md\:h-64 {
+        height: 16rem;
+    }
+
+    .md\:h-\[500px\] {
+        height: 500px;
+    }
+
+    .md\:border-\[12px\] {
+        border-width: 12px;
+    }
+
+    .md\:grid-cols-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* ══════════════════════════════════════════════════════════════
+   RESPONSIVE — lg (1024px+)
+   ══════════════════════════════════════════════════════════════ */
+@media (min-width: 1024px) {
+    .lg\:grid-cols-12 {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+    }
+
+    .lg\:col-span-6 {
+        grid-column: span 6 / span 6;
+    }
+
+    .lg\:col-span-7 {
+        grid-column: span 7 / span 7;
+    }
+
+    .lg\:col-span-5 {
+        grid-column: span 5 / span 5;
+    }
+
+    .lg\:gap-0 {
+        gap: 0;
+    }
+
+    .lg\:gap-12 {
+        gap: 3rem;
+    }
+
+    .lg\:gap-16 {
+        gap: 4rem;
+    }
+
+    .lg\:mt-0 {
+        margin-top: 0;
+    }
+
+    .lg\:text-7xl {
+        font-size: 4.5rem;
+        line-height: 1;
+    }
+
+    .lg\:leading-\[0\.9\] {
+        line-height: 0.9;
+    }
+
+    .lg\:aspect-auto {
+        aspect-ratio: auto;
+    }
+
+    .lg\:-ml-20 {
+        margin-left: -5rem;
+    }
+}
+
+/* ── Hover States ── */
+.hover\:grayscale-0:hover {
+    filter: grayscale(0%);
+}
+
+.hover\:gap-5:hover {
+    gap: 1.25rem;
+}
+
+.group:hover .group-hover\:border-secondary\/20 {
+    border-color: rgba(156, 132, 73, 0.2);
+}
+
+/* ── CTA Section Mobile Text Spacing Fix ── */
+@media (max-width: 767px) {
+    .cta-section .cta-wrap .cta-content .meta-connect h3 {
+        font-size: 16px !important;
+        line-height: 1.1 !important;
+        letter-spacing: 0.02em;
+        padding: 0 10px;
+    }
+
+    .cta-section .meta-connect h3 {
+        font-size: 16px !important;
+        line-height: 1.1 !important;
+        letter-spacing: 0.02em;
+    }
+
+    .cta-section .cta-wrap .cta-content .meta-block .section-title h2,
+    .cta-section .cta-wrap .cta-content .meta-block .section-primary-title {
+        line-height: 1.3 !important;
+    }
+
+    .cta-section .cta-wrap .cta-content .meta-block p {
+        line-height: 1.6 !important;
+        margin-bottom: 15px;
+    }
+}
+
+/* ── Book Consultation Meta Connect Line Height (Fix overlapping text) ── */
+.cta-section .cta-wrap .cta-content .meta-connect h3,
+.cta-section.cta-sc-home .cta-wrap .cta-content .meta-connect h3,
+.cta-section.cta-sc-inner .cta-wrap .cta-content .meta-connect h3,
+.meta-connect h3 {
+    color: #ffffff !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-weight: 400 !important;
+    letter-spacing: normal !important;
+    line-height: 1.45 !important;
+    font-size: 16px !important;
+    margin: 0 !important;
+}
+
+/* ── Book Consultation Button Design (White Border Box matching reference) ── */
+.cta-section .cta-wrap .cta-content .meta-block .cta-btn,
+.cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block .cta-btn,
+.cta-section .cta-btn,
+.cta-sc-inner .cta-btn {
+    color: #ffffff !important;
+    background-color: transparent !important;
+    background: transparent !important;
+    border: 1.5px solid #ffffff !important;
+    border-radius: 0px !important;
+    font-family: 'Manrope', sans-serif !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+    min-height: 48px !important;
+    padding: 12px 28px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    width: fit-content !important;
+    box-shadow: none !important;
+    transition: all 0.3s ease !important;
+}
+
+.cta-section .cta-wrap .cta-content .meta-block .cta-btn span,
+.cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block .cta-btn span {
+    color: #ffffff !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    transition: color 0.3s ease !important;
+}
+
+.cta-section .cta-wrap .cta-content .meta-block .cta-btn .btn-arrow,
+.cta-section .cta-wrap .cta-content .meta-block .cta-btn svg,
+.cta-section .cta-wrap .cta-content .meta-block .cta-btn i,
+.cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block .cta-btn .btn-arrow,
+.cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block .cta-btn svg,
+.cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block .cta-btn i {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    line-height: 1 !important;
+    font-size: 11px !important;
+    margin-left: 4px !important;
+    transition: transform 0.3s ease, color 0.3s ease, fill 0.3s ease !important;
+}
+
+.cta-section .cta-wrap .cta-content .meta-block .cta-btn:hover,
+.cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block .cta-btn:hover,
+.cta-section .cta-btn:hover,
+.cta-sc-inner .cta-btn:hover {
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+    border-color: #ffffff !important;
+    color: #b06080 !important;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.25) !important;
+}
+
+.cta-section .cta-wrap .cta-content .meta-block .cta-btn:hover span,
+.cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block .cta-btn:hover span,
+.cta-section .cta-wrap .cta-content .meta-block .cta-btn:hover .btn-arrow,
+.cta-section .cta-wrap .cta-content .meta-block .cta-btn:hover svg,
+.cta-section .cta-wrap .cta-content .meta-block .cta-btn:hover i,
+.cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block .cta-btn:hover .btn-arrow,
+.cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block .cta-btn:hover svg,
+.cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block .cta-btn:hover i {
+    color: #b06080 !important;
+    fill: #b06080 !important;
+    stroke: #b06080 !important;
+}
+
+.cta-section .cta-wrap .cta-content .meta-block .cta-btn:hover .btn-arrow,
+.cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block .cta-btn:hover .btn-arrow {
+    transform: translateX(4px) !important;
+}
+
+/* ── CTA Section Tablet & Mobile Responsive ── */
+@media (max-width: 1199px) {
+
+    .cta-section.cta-sc-inner,
+    .cta-section {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+        margin-bottom: 60px !important;
+    }
+
+    .cta-section.cta-sc-inner .cta-wrap,
+    .cta-section .cta-wrap {
+        padding: 50px 40px !important;
+        border-radius: 18px !important;
+        min-height: auto !important;
+    }
+
+    .cta-section.cta-sc-inner .cta-wrap .cta-content,
+    .cta-section .cta-wrap .cta-content {
+        gap: 36px !important;
+        max-width: 100% !important;
+    }
+
+    .cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block .section-title .title,
+    .cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block h2.title,
+    .cta-section .cta-wrap .cta-content .meta-block .section-title .title,
+    .cta-section .cta-wrap .cta-content .meta-block h2.title {
+        font-size: 32px !important;
+        line-height: 1.2 !important;
+    }
+
+    .cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block p,
+    .cta-section .cta-wrap .cta-content .meta-block p {
+        font-size: 15px !important;
+        line-height: 1.5 !important;
+    }
+
+    .cta-section.cta-sc-inner .cta-wrap .cta-content .meta-connect h3,
+    .cta-section .cta-wrap .cta-content .meta-connect h3,
+    .meta-connect h3 {
+        font-size: 15px !important;
+        line-height: 1.45 !important;
+    }
+}
+
+@media (max-width: 767px) {
+
+    .cta-section.cta-sc-inner,
+    .cta-section {
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+        margin-bottom: 50px !important;
+    }
+
+    .cta-section.cta-sc-inner .cta-wrap,
+    .cta-section .cta-wrap {
+        padding: 40px 24px !important;
+        border-radius: 16px !important;
+    }
+
+    .cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block .section-title .title,
+    .cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block h2.title,
+    .cta-section .cta-wrap .cta-content .meta-block .section-title .title,
+    .cta-section .cta-wrap .cta-content .meta-block h2.title {
+        font-size: 26px !important;
+        line-height: 1.25 !important;
+    }
+
+    .cta-section.cta-sc-inner .cta-wrap .cta-content .meta-block p,
+    .cta-section .cta-wrap .cta-content .meta-block p {
+        font-size: 14px !important;
+        line-height: 1.5 !important;
+    }
+
+    .cta-section.cta-sc-inner .cta-wrap .cta-content .meta-connect h3,
+    .cta-section .cta-wrap .cta-content .meta-connect h3,
+    .meta-connect h3 {
+        font-size: 14px !important;
+        line-height: 1.45 !important;
+    }
+}
+
+/* ── Thin Custom Black Scrollbar ── */
+html,
+body {
+    scrollbar-color: #000000 #e0e0e0;
+    scrollbar-width: thin;
+}
+
+::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    width: 3px !important;
+    height: 3px !important;
+}
+
+::-webkit-scrollbar-track,
+body::-webkit-scrollbar-track {
+    background: #e0e0e0 !important;
+    box-shadow: none !important;
+}
+
+::-webkit-scrollbar-thumb,
+body::-webkit-scrollbar-thumb {
+    background-color: #000000 !important;
+    outline: none !important;
+}
+
+::-webkit-scrollbar-thumb:hover,
+body::-webkit-scrollbar-thumb:hover {
+    background-color: #222222 !important;
+}
+
+/* ── About Page Hero Section Full Width (Edge-to-Edge) ── */
+.about-hero-section {
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+.about-hero-section .inner-container {
+    width: 100% !important;
+    max-width: 100% !important;
+    border-radius: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* ── About Page Wide Content Container ── */
+.about-page-content-section .container,
+.about-page-content-section-three .container,
+.about-page-philosophy-section .container,
+.about-page-research-section .container,
+.areas-of-sp-intrest .container,
+.about-page-content-section .custom-container,
+.about-page-content-section-three .custom-container,
+.about-page-philosophy-section .custom-container,
+.about-page-research-section .custom-container,
+.areas-of-sp-intrest .custom-container {
+    max-width: 1600px !important;
+    width: 95% !important;
+}
+
+/* ── About Page Section 3: Profile & Dual-Qualification (Aligned to Floating Icons Center) ── */
+@media (min-width: 992px) {
+    .about-page-content-section-two {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .about-page-content-section-two .profile-dual-qual-container,
+    .about-page-content-section-two .container.custom-container {
+        max-width: calc(100% - 47px) !important;
+        width: calc(100% - 47px) !important;
+        margin-left: 47px !important;
+        margin-right: 0 !important;
+        padding-left: 0 !important;
+    }
+}
+
+/* ── About Page Body Content Text Color to Black ── */
+.about-page-content-section,
+.about-page-content-section-two,
+.about-page-content-section-three,
+.about-page-philosophy-section,
+.about-page-research-section,
+.areas-of-sp-intrest,
+.about-page-content-section p,
+.about-page-content-section-two p,
+.about-page-content-section-three p,
+.about-page-philosophy-section p,
+.about-page-philosophy-section li,
+.about-page-research-section p,
+.about-page-research-section li,
+.ab-pg-dt .section-title-block p,
+.content-block .text p,
+.philosophy-of-care-content p,
+.research-content p,
+.dt-content p,
+.dt-content li {
+    color: #000000 !important;
+}
+
+.about-page-content-section h2,
+.about-page-content-section-two h2,
+.about-page-content-section-three h2,
+.about-page-philosophy-section h2,
+.about-page-research-section h2,
+.about-page-content-section .title,
+.about-page-content-section-two .title,
+.about-page-research-section .title {
+    color: #000000 !important;
+}
+
+.about-page-research-section .research-content .title,
+.about-page-research-section h2.title {
+    margin-bottom: 24px !important;
+}
+
+.about-page-research-section {
+    padding-bottom: 0px !important;
+}
+
+.about-page-research-section .rc-dt-block {
+    margin-top: 65px !important;
+    margin-bottom: 90px !important;
+}
+
+/* Research Publication Logos - Reduced container width & centered with equal 90px bottom gap */
+.about-page-research-section .research-logos-container,
+.page-template-about .about-page-research-section .research-logos-container {
+    max-width: 1200px !important;
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+    margin-top: 0px !important;
+    margin-bottom: 90px !important;
+}
+
+.page-template-about .areas-of-sp-intrest,
+.areas-of-sp-intrest {
+    padding-top: 0px !important;
+}
+
+@media (min-width: 1400px) {
+
+    .about-page-research-section .research-logos-container,
+    .page-template-about .about-page-research-section .research-logos-container {
+        max-width: 1200px !important;
+    }
+}
+
+@media (max-width: 1199px) and (min-width: 992px) {
+
+    .about-page-research-section .research-logos-container,
+    .page-template-about .about-page-research-section .research-logos-container {
+        max-width: 960px !important;
+    }
+}
+
+@media (max-width: 991px) and (min-width: 768px) {
+
+    .about-page-research-section .research-logos-container,
+    .page-template-about .about-page-research-section .research-logos-container {
+        max-width: 720px !important;
+    }
+}
+
+@media (max-width: 991px) {
+    .about-page-research-section .rc-dt-block {
+        margin-top: 50px !important;
+        margin-bottom: 60px !important;
+    }
+
+    .about-page-research-section .research-logos-container,
+    .page-template-about .about-page-research-section .research-logos-container {
+        margin-bottom: 60px !important;
+    }
+}
+
+/* ── Section 7: Areas of Special Interest Styling (White text, no underline, Manrope font) ── */
+.areas-of-sp-intrest,
+.areas-of-sp-intrest h2,
+.areas-of-sp-intrest h2.title,
+.areas-of-sp-intrest .title,
+.areas-of-sp-intrest p,
+.areas-of-sp-intrest ul,
+.areas-of-sp-intrest li,
+.areas-of-sp-intrest li a {
+    font-family: 'Manrope', sans-serif !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.areas-of-sp-intrest li a:hover {
+    color: #F8C8DC !important;
+    text-decoration: none !important;
+}
+
+/* Areas of Special Interest Button Styling */
+.areas-of-sp-intrest .content-block .button-box {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    margin-top: 36px !important;
+}
+
+.areas-of-sp-intrest .content-block .button-box .link,
+.areas-of-sp-intrest .content-block .button-box .btn-condition-link {
+    color: #ffffff !important;
+    background-color: transparent !important;
+    background: transparent !important;
+    border: 1.5px solid #ffffff !important;
+    border-radius: 0px !important;
+    font-family: 'Manrope', sans-serif !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+    min-height: 48px !important;
+    padding: 12px 28px !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    box-shadow: none !important;
+    transition: all 0.3s ease !important;
+}
+
+.areas-of-sp-intrest .content-block .button-box .link span,
+.areas-of-sp-intrest .content-block .button-box .btn-condition-link span {
+    color: #ffffff !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    transition: color 0.3s ease !important;
+}
+
+.areas-of-sp-intrest .content-block .button-box .link .btn-arrow,
+.areas-of-sp-intrest .content-block .button-box .btn-condition-link .btn-arrow {
+    color: #ffffff !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    line-height: 1 !important;
+    font-size: 14px !important;
+    transition: transform 0.3s ease, color 0.3s ease !important;
+}
+
+.areas-of-sp-intrest .content-block .button-box .link .btn-arrow svg,
+.areas-of-sp-intrest .content-block .button-box .btn-condition-link .btn-arrow svg,
+.areas-of-sp-intrest .content-block .button-box .link .btn-arrow i,
+.areas-of-sp-intrest .content-block .button-box .btn-condition-link .btn-arrow i {
+    fill: currentColor !important;
+    color: inherit !important;
+    transition: fill 0.3s ease, color 0.3s ease !important;
+}
+
+.areas-of-sp-intrest .content-block .button-box .link:hover,
+.areas-of-sp-intrest .content-block .button-box .btn-condition-link:hover {
+    background-color: #ffffff !important;
+    background: #ffffff !important;
+    border-color: #ffffff !important;
+    color: #b06080 !important;
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.25) !important;
+}
+
+.areas-of-sp-intrest .content-block .button-box .link:hover span,
+.areas-of-sp-intrest .content-block .button-box .btn-condition-link:hover span,
+.areas-of-sp-intrest .content-block .button-box .link:hover .btn-arrow,
+.areas-of-sp-intrest .content-block .button-box .btn-condition-link:hover .btn-arrow {
+    color: #b06080 !important;
+}
+
+.areas-of-sp-intrest .content-block .button-box .link:hover .btn-arrow,
+.areas-of-sp-intrest .content-block .button-box .btn-condition-link:hover .btn-arrow {
+    transform: translateX(4px) !important;
+}
+
+/* ── Single Procedure, About & Contact Page Content Aligned to Floating Icons Center (47px) ── */
+@media (min-width: 992px) {
+
+    .pageTitle .custom-container,
+    .procedures-single-page-content .custom-container,
+    .page-template-about .custom-container,
+    .page-template-about .container,
+    .about-page-philosophy-section .custom-container,
+    .about-page-content-section-two .custom-container,
+    .about-page-research-section .custom-container,
+    .about-page-content-section .custom-container,
+    .about-page-content-section-three .custom-container,
+    .about-page-philosophy-section .image-gallery,
+    .page-template-contact .custom-container,
+    .contact-page-content .custom-container {
+        max-width: calc(100% - 94px) !important;
+        width: calc(100% - 94px) !important;
+        margin-left: 47px !important;
+        margin-right: 47px !important;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+}
+
+/* ── Diagnosis & Prevention Page Text Styling ── */
+.page-template-diagnosis-and-prevention .page-title-section h1,
+.page-template-diagnosis-and-prevention .page-title-section .title-block h1,
+.page-template-diagnosis-and-prevention .procedure-hero-title,
+.procedure-hero-title {
+    font-family: 'Cormorant Garamond', serif !important;
+}
+
+.page-template-diagnosis-and-prevention .diagnosis-page-content h1,
+.page-template-diagnosis-and-prevention .diagnosis-page-content h2,
+.page-template-diagnosis-and-prevention .diagnosis-page-content h3,
+.page-template-diagnosis-and-prevention .diagnosis-page-content h4,
+.page-template-diagnosis-and-prevention .content-block h2,
+.page-template-diagnosis-and-prevention .image-content-block h3,
+.diagnosis-page-content .content-block h2,
+.diagnosis-page-content .image-content-block h3,
+.diagnosis-page-content h2,
+.diagnosis-page-content h3 {
+    font-family: 'Manrope', sans-serif !important;
+    color: rgb(176, 96, 128) !important;
+}
+
+.page-template-diagnosis-and-prevention .diagnosis-page-content p,
+.page-template-diagnosis-and-prevention .diagnosis-page-content li,
+.page-template-diagnosis-and-prevention .diagnosis-page-content span,
+.page-template-diagnosis-and-prevention .content-block p,
+.page-template-diagnosis-and-prevention .image-content-block p,
+.diagnosis-page-content .content-block p,
+.diagnosis-page-content .image-content-block p {
+    font-family: 'Manrope', sans-serif !important;
+    color: #000000 !important;
+}
+
+/* ── FAQ Page Black Text & Manrope Typography Override ── */
+.page-template-faq .page-title-section h1,
+.page-template-faq .page-title-section .title-block h1,
+body.page-template-faq .page-title-section h1,
+body.page-template-faq .page-title-section .title-block h1,
+.page-template-faq .faq-page-content h1,
+.page-template-faq .faq-page-content h2,
+.page-template-faq .faq-page-content h3,
+.page-template-faq .faq-page-content h4 {
+    font-family: 'Cormorant Garamond', serif !important;
+    color: #000000 !important;
+}
+
+.page-template-faq .faq-page-content p,
+.page-template-faq .faq-page-content li,
+.page-template-faq .faq-page-content span,
+.page-template-faq .faq-page-content a,
+.faq-page-content .accordion .accordion-item .accordion-header .accordion-button,
+.faq-page-content .accordion .accordion-item .accordion-body,
+.faq-page-content .accordion .accordion-item .accordion-body p,
+.faq-page-content .accordion .accordion-item .accordion-body li,
+.faq-page-content .accordion .accordion-item .accordion-body span,
+.accordion-button {
+    font-family: 'Manrope', sans-serif !important;
+    color: #000000 !important;
+}
+
+/* ── Universal FAQ / Accordion Plus & Minus Button Styles ── */
+.faq-block .accordion .accordion-button,
+.faq-page-content .accordion .accordion-button {
+    cursor: pointer !important;
+    position: relative !important;
+}
+
+.faq-block .accordion .accordion-button::after,
+.faq-page-content .accordion .accordion-button::after {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 30px !important;
+    height: 30px !important;
+    border: 1.5px solid rgb(176, 96, 128) !important;
+    border-radius: 50% !important;
+    background-image: none !important;
+    content: "+" !important;
+    font-size: 18px !important;
+    font-weight: 500 !important;
+    color: rgb(176, 96, 128) !important;
+    line-height: 1 !important;
+    position: absolute !important;
+    right: 28px !important;
+    top: 50% !important;
+    transform: translateY(-50%) rotate(0deg) !important;
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease !important;
+    pointer-events: none !important;
+}
+
+.faq-block .accordion .accordion-button:hover::after,
+.faq-page-content .accordion .accordion-button:hover::after {
+    background-color: rgb(176, 96, 128) !important;
+    color: #ffffff !important;
+}
+
+.faq-block .accordion .accordion-button:not(.collapsed)::after,
+.faq-block .accordion .accordion-button[aria-expanded="true"]::after,
+.faq-page-content .accordion .accordion-button:not(.collapsed)::after,
+.faq-page-content .accordion .accordion-button[aria-expanded="true"]::after {
+    content: "–" !important;
+    border-color: rgb(176, 96, 128) !important;
+    color: rgb(176, 96, 128) !important;
+    transform: translateY(-50%) rotate(180deg) !important;
+}
+
+.faq-block .accordion .accordion-button:not(.collapsed):hover::after,
+.faq-block .accordion .accordion-button[aria-expanded="true"]:hover::after,
+.faq-page-content .accordion .accordion-button:not(.collapsed):hover::after,
+.faq-page-content .accordion .accordion-button[aria-expanded="true"]:hover::after {
+    content: "–" !important;
+    background-color: rgb(176, 96, 128) !important;
+    border-color: rgb(176, 96, 128) !important;
+    color: #ffffff !important;
+}
+
+/* ── Procedure & Condition Page FAQ Text Styling ── */
+.treatment-page-content .faq-block .accordion .accordion-item .accordion-body,
+.treatment-page-content .faq-block .accordion .accordion-item .accordion-body p,
+.treatment-page-content .faq-block .accordion .accordion-item .accordion-body li,
+.treatment-page-content .faq-block .accordion .accordion-item .accordion-body span {
+    color: #222222 !important;
+}
+
+/* ── Gallery Page Black Title Override ── */
+.page-template-gallery .page-title-section h1,
+.page-template-gallery .page-title-section .title-block h1,
+body.page-template-gallery .page-title-section h1 {
+    color: #000000 !important;
+}
+
+/* ── Contact Page Black Text Override (Except Location Badge & Location Title) ── */
+.page-template-contact .pageTitle *,
+.page-template-contact .page-title-section *,
+.page-template-contact .contact-page-content,
+.page-template-contact .contact-page-content h1,
+.page-template-contact .contact-page-content h2,
+.page-template-contact .contact-page-content h4,
+.page-template-contact .contact-page-content h5,
+.page-template-contact .contact-page-content p,
+.page-template-contact .contact-page-content a,
+.page-template-contact .contact-page-content li,
+.page-template-contact .contact-page-content address,
+.page-template-contact .contact-page-content address p,
+.page-template-contact .contact-page-content address a,
+.page-template-contact .contact-form label,
+.page-template-contact .contact-form label *,
+.page-template-contact .contact-form .form-control,
+.page-template-contact .contact-form .button-link {
+    color: #000000 !important;
+}
+
+.page-template-contact .contact-form label,
+.page-template-contact .contact-form label *,
+.page-template-contact .contact-form input,
+.page-template-contact .contact-form textarea,
+.page-template-contact .contact-form select,
+.page-template-contact .contact-form .form-control {
+    text-transform: none !important;
+}
+
+.page-template-contact .contact-form label,
+.page-template-contact .contact-form .form-label,
+.contact-page-content .contact-form label {
+    margin-bottom: 12px !important;
+    display: block !important;
+    line-height: 1.4 !important;
+    font-size: 17px !important;
+}
+
+.page-template-contact .contact-form .form-group,
+.contact-page-content .contact-form .form-group {
+    margin-bottom: 18px !important;
+}
+
+.page-template-contact .contact-form input.form-control,
+.page-template-contact .contact-form select.form-control,
+.contact-page-content .contact-form input.form-control,
+.contact-page-content .contact-form select.form-control {
+    height: 56px !important;
+    padding: 10px 22px !important;
+    font-size: 16px !important;
+}
+
+.page-template-contact .contact-form textarea,
+.page-template-contact .contact-form textarea.form-control,
+.contact-page-content .contact-form textarea,
+.contact-page-content .contact-form textarea.form-control,
+.jajini-ajax-contact-form textarea {
+    height: 150px !important;
+    min-height: 150px !important;
+    padding: 14px 22px !important;
+    font-size: 16px !important;
+}
+
+.page-template-contact .contact-form select,
+.contact-page-content .contact-form select {
+    height: 56px !important;
+    padding: 10px 22px !important;
+    font-size: 16px !important;
+    background-color: #ffffff !important;
+    border: 1px solid rgba(0, 0, 0, 0.2) !important;
+    border-radius: 4px !important;
+    cursor: pointer !important;
+}
+
+.page-template-contact .contact-form .button_box,
+.contact-page-content .contact-form .button_box {
+    margin-top: 15px !important;
+}
+
+.page-template-contact .contact-page-content a,
+.page-template-contact .contact-page-content address a {
+    text-decoration: none !important;
+    transition: color 0.3s ease !important;
+}
+
+.page-template-contact a[href^="tel:"]:hover,
+.page-template-contact a[href^="mailto:"]:hover,
+.page-template-contact address a[href^="tel:"]:hover,
+.page-template-contact address a[href^="mailto:"]:hover {
+    color: #b06080 !important;
+    text-decoration: none !important;
+}
+
+.page-template-contact .contact-page-content address h3,
+.page-template-contact .location-name-text,
+.location-name-text {
+    color: #000000 !important;
+}
+
+.page-template-contact .location-badge-text,
+.location-badge-text {
+    color: #F8C8DC !important;
+}
+
+/* Submit Button Styling: Black rectangular outline, black text & arrow, no animation */
+.page-template-contact .contact-form .button-link,
+.page-template-contact .button-link,
+.contact-page-content .contact-form .button-link {
+    color: #000000 !important;
+    background-color: transparent !important;
+    background: transparent !important;
+    border: 1.5px solid #000000 !important;
+    border-radius: 0px !important;
+    font-family: 'Manrope', sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    letter-spacing: 2px !important;
+    text-transform: uppercase !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+    min-height: 48px !important;
+    padding: 12px 28px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    box-shadow: none !important;
+    animation: none !important;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease !important;
+}
+
+.page-template-contact .contact-form .button-link span,
+.page-template-contact .contact-form .button-link .btn-arrow,
+.page-template-contact .contact-form .button-link svg.btn-arrow,
+.page-template-contact .contact-form .button-link i {
+    color: #000000 !important;
+    fill: #000000 !important;
+    animation: none !important;
+}
+
+.page-template-contact .contact-form .button-link:hover,
+.page-template-contact .button-link:hover,
+.contact-page-content .contact-form .button-link:hover {
+    background-color: rgb(176, 96, 128) !important;
+    background: rgb(176, 96, 128) !important;
+    border-color: rgb(176, 96, 128) !important;
+    color: #ffffff !important;
+    animation: none !important;
+    box-shadow: 0 4px 15px rgba(176, 96, 128, 0.3) !important;
+}
+
+.page-template-contact .contact-form .button-link:hover span,
+.page-template-contact .contact-form .button-link:hover .btn-arrow,
+.page-template-contact .contact-form .button-link:hover svg.btn-arrow,
+.page-template-contact .contact-form .button-link:hover svg.btn-arrow polygon,
+.page-template-contact .contact-form .button-link:hover i {
+    color: #ffffff !important;
+    fill: #ffffff !important;
+    animation: none !important;
+}
+
+@keyframes jajini-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.page-template-contact .contact-form .button-link .btn-spinner,
+.contact-page-content .contact-form .button-link .btn-spinner,
+.contact-form .button-link .btn-spinner,
+.button_box .button-link .btn-spinner {
+    display: inline-block !important;
+    vertical-align: middle !important;
+    animation: jajini-spin 1s linear infinite !important;
+    color: inherit !important;
+}
+
+.page-template-contact .contact-form .button-link:disabled,
+.contact-page-content .contact-form .button-link:disabled,
+.contact-form .button-link:disabled,
+.button_box .button-link:disabled {
+    opacity: 0.75 !important;
+    cursor: not-allowed !important;
+    pointer-events: none !important;
+}
+
+/* ── Procedure Dropdown Sub-menu: White Arrow + Spacing ── */
+header .dropdown-menu .dropdown-item,
+header .dropdown-menu>li>a {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 6px !important;
+}
+
+/* SVG arrows are injected inline by JS — target svg path fill */
+header .dropdown-menu .dropdown-item i svg path,
+header .dropdown-menu>li>a i svg path,
+header .dropdown-menu .dropdown-item i svg rect,
+header .dropdown-menu>li>a i svg rect {
+    fill: #ffffff !important;
+    opacity: 1 !important;
+}
+
+/* Fallback: img not yet replaced — force white via filter */
+header .dropdown-menu .dropdown-item i img,
+header .dropdown-menu>li>a i img {
+    filter: brightness(0) invert(1) !important;
+}
+
+/* Offcanvas mobile sub-items */
+.offcanvas .dropdown-menu>li>a i svg path,
+.offcanvas .dropdown-menu .dropdown-item i svg path {
+    fill: #ffffff !important;
+    opacity: 1 !important;
+}
+
+/* ── Footer Typography Enforcement ── */
+.theme-footer h1,
+.theme-footer h2,
+.theme-footer h3,
+.theme-footer h4,
+.theme-footer h5,
+.theme-footer h6,
+footer h1,
+footer h2,
+footer h3,
+footer h4,
+footer h5,
+footer h6 {
+    font-family: 'Cormorant Garamond', serif !important;
+}
+
+.theme-footer,
+.theme-footer p,
+.theme-footer a,
+.theme-footer li,
+.theme-footer span,
+.theme-footer address,
+.theme-footer div,
+footer p,
+footer a,
+footer li,
+footer span,
+footer address {
+    font-family: 'Manrope', sans-serif !important;
+}
+
+/* ── Universal Footer Non-Heading 18px Font Size Rule ── */
+.theme-footer p,
+.theme-footer p *,
+.theme-footer p,
+.theme-footer a,
+.theme-footer li,
+.theme-footer span,
+.theme-footer address,
+.theme-footer address p,
+.theme-footer address p *,
+.theme-footer address ul li,
+.theme-footer address ul li a,
+.theme-footer address h6,
+.theme-footer .footer-about .footer-text p,
+.theme-footer .footer-about .footer-text p *,
+.theme-footer .footer-about .button-box .link,
+.theme-footer .footer-details .footer-links ul li a,
+.theme-footer .footer-details .footer-social-block h4,
+.theme-footer .footer-bottom .copy-content p,
+.theme-footer .footer-bottom .copy-content p *,
+footer p,
+footer a,
+footer li,
+footer span,
+footer address {
+    font-size: 16px !important;
+    font-weight: 300 !important;
+}
+
+/* ── Front Page Body Typography Override (Manrope) ── */
+body.home,
+body.page-template-front-page,
+.home body,
+.home p,
+.home li,
+.home span,
+.home a,
+.home label,
+.home blockquote,
+.home button,
+.home input,
+.home textarea,
+.home .btn,
+.home .label-caps,
+.home-cinematic-wrapper,
+.home-cinematic-wrapper p,
+.home-cinematic-wrapper li,
+.home-cinematic-wrapper span,
+.home-cinematic-wrapper a,
+.home-cinematic-wrapper label,
+.home-cinematic-wrapper blockquote,
+.home-cinematic-wrapper button,
+.home-cinematic-wrapper input,
+.home-cinematic-wrapper textarea {
+    font-family: 'Manrope', sans-serif !important;
+}
+
+/* ── Single Procedure Page Typography Enforcement ── */
+.page-template-single-procedure .procedure-hero-title,
+.page-template-single-procedure .cinematic-hero-title,
+.page-template-single-procedure .page-title-section h1,
+.page-template-single-procedure .page-title-section .title-block h1,
+body.page-template-single-procedure .procedure-hero-title,
+body.page-template-single-procedure .cinematic-hero-title,
+body.page-template-single-procedure .page-title-section h1,
+body.page-template-single-procedure .page-title-section .title-block h1 {
+    font-family: 'Cormorant Garamond', serif !important;
+}
+
+body.page-template-single-procedure .procedure-hero-section *:not(.procedure-hero-title),
+body.page-template-single-procedure .procedures-single-page-content,
+body.page-template-single-procedure .procedures-single-page-content *,
+body.page-template-single-procedure .treatment-page-content,
+body.page-template-single-procedure .treatment-page-content *,
+body.page-template-single-procedure .cta-section.cta-sc-inner,
+body.page-template-single-procedure .cta-section.cta-sc-inner * {
+    font-family: 'Manrope', sans-serif !important;
+}
+
+.procedures-single-page-content .content-block h2,
+.procedures-single-page-content .extra-content-block h2,
+.treatment-page-content .content-block h2,
+.treatment-page-content .extra-content-block h2,
+.treatment-page-content .content-block * {
+    text-transform: none !important;
+}
+
+.procedure-hero-desc p,
+.condition-hero-desc p,
+.procedure-hero-desc,
+.condition-hero-desc {
+    font-size: 18px !important;
+}
+
+/* ── Conditions & Procedures Pages Typography Enforcement ── */
+.page-template-conditions .page-title-section h1,
+.page-template-conditions .page-title-section .title-block h1,
+.page-template-procedures .page-title-section h1,
+.page-template-procedures .page-title-section .title-block h1,
+.page-template-single-condition .condition-hero-title,
+body.page-template-conditions .page-title-section h1,
+body.page-template-procedures .page-title-section h1,
+body.page-template-single-condition .condition-hero-title {
+    font-family: 'Cormorant Garamond', serif !important;
+}
+
+body.page-template-conditions .pageTitle *,
+body.page-template-conditions .conditions-main-section,
+body.page-template-conditions .conditions-main-section *,
+body.page-template-conditions .cta-section.cta-sc-inner,
+body.page-template-conditions .cta-section.cta-sc-inner *,
+body.page-template-procedures .pageTitle *,
+body.page-template-procedures .procedures-main-section,
+body.page-template-procedures .procedures-main-section *,
+body.page-template-procedures .cta-section.cta-sc-inner,
+body.page-template-procedures .cta-section.cta-sc-inner *,
+body.page-template-single-condition .condition-hero-section *:not(.condition-hero-title),
+body.page-template-single-condition .conditions-single-page-content,
+body.page-template-single-condition .conditions-single-page-content *,
+body.page-template-single-condition .treatment-page-content,
+body.page-template-single-condition .treatment-page-content *,
+body.page-template-single-condition .cta-section.cta-sc-inner,
+body.page-template-single-condition .cta-section.cta-sc-inner * {
+    font-family: 'Manrope', sans-serif !important;
+}
+
+/* ── Blogs Pages Typography Enforcement ── */
+.page-template-page-blogs .page-title-section h1,
+.page-template-page-blogs .page-title-section .title-block h1,
+.single-blog .blog-single-page-title-section h1,
+.single-blog .blog-single-page-title-section .title-block h1,
+body.page-template-page-blogs .page-title-section h1,
+body.single-blog .blog-single-page-title-section h1 {
+    font-family: 'Cormorant Garamond', serif !important;
+}
+
+body.page-template-page-blogs .blog-card,
+body.page-template-page-blogs .blog-card *:not(i):not([class*="fa-"]),
+body.page-template-page-blogs .pagination,
+body.page-template-page-blogs .pagination *:not(i):not([class*="fa-"]),
+body.single-blog .blog-single-body-content,
+body.single-blog .blog-single-body-content *:not(h1):not(h2):not(h3):not(h4):not(h5):not(h6):not(i):not([class*="fa-"]),
+body.single-blog .blog-meta-info,
+body.single-blog .blog-meta-info *:not(i):not([class*="fa-"]) {
+    font-family: 'Manrope', sans-serif !important;
+}
+
+/* Ensure FontAwesome icons render correctly across all pages */
+i.fas,
+i.far,
+i.fab,
+i.fa,
+i[class*="fa-"],
+.blog-card i,
+.blog-meta-info i,
+.more-blog-card i {
+    font-family: 'Font Awesome 6 Free' !important;
+    font-style: normal !important;
+    font-variant: normal !important;
+    text-rendering: auto !important;
+    line-height: 1 !important;
+}
+
+i.far,
+i.fa-regular,
+.far {
+    font-weight: 400 !important;
+}
+
+i.fas,
+i.fa-solid,
+.fas {
+    font-weight: 900 !important;
+}
+
+i.fab,
+i.fa-brands,
+.fab {
+    font-family: 'Font Awesome 6 Brands' !important;
+    font-weight: 400 !important;
+}
+
+/* ── Page Titles / Breadcrumbs Fixed Header Alignment ── */
+.pageTitle {
+    margin-top: 0 !important;
+    padding-top: 62px !important;
+    padding-bottom: 15px !important;
+}
+
+@media (max-width: 991.98px) {
+    .pageTitle {
+        padding-top: 55px !important;
+        padding-bottom: 15px !important;
+    }
+}

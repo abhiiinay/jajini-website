@@ -1,0 +1,56 @@
+# WordPress sensitive configuration & environment files
+wp-config.php
+.htaccess
+.htaccess.bk
+.user.ini
+php.ini
+.ftpquota
+.well-known/
+cgi-bin/
+
+# WordPress generated & runtime directories
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/wflogs/
+wp-content/backups/
+wp-content/backup-db/
+wp-content/ai1wm-backups/
+wp-content/updraft/
+
+# Drop-in cache / security generated files
+wp-content/advanced-cache.php
+wp-content/object-cache.php
+wp-content/db.php
+wordfence-waf.php
+
+# Logs, debug, scratch & temporary files
+error_log
+*.log
+wp-content/debug.log
+scratch/
+footer_preview.html
+
+# Backup, archive & database dump files
+*.bk
+*.bk.php
+*.bak
+*.sql
+*.sql.gz
+*.zip
+*.tar.gz
+
+# Node / Composer dependencies (if any)
+node_modules/
+vendor/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
